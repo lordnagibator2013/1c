@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="41c247ec-e899-4b52-a841-0f8c69c4bb00">
+  <name>ДобавлениеИИзменениеКонтрагенты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Добавление и изменение контрагенты</value>
+  </synonym>
+</mdclass:Role>
