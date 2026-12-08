@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e8c5147b-7964-43c7-9215-e62d84b57de8">
+  <name>ПоказыватьСклады</name>
+  <synonym>
+    <key>ru</key>
+    <value>Показывать склады</value>
+  </synonym>
+  <location>Constant.УчетПоСкладам</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Document.Покупка.Attribute.Склад</content>
+  <content>Document.Продажа.Attribute.Склад</content>
+</mdclass:FunctionalOption>
